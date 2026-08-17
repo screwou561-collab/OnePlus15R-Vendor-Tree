@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RFTOOLKIT>
+    <TestCase mode="Factory" power_boost="true">
+        <RAT name="LTE">
+            <Band number="41">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                </Channel>
+            </Band>
+            <Band number="28">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                </Channel>
+            </Band>
+        </RAT>
+        <RAT name="NR5G">
+            <Band number="28">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                </Channel>
+            </Band>
+        </RAT>
+    </TestCase>
+    <TestCase mode="NPT" power_boost="true">
+        <RAT name="LTE">
+            <Band number="41">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                </Channel>
+            </Band>
+            <Band number="28">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="Mid">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                </Channel>
+            </Band>
+        </RAT>
+        <RAT name="NR5G">
+            <Band number="28">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="Mid">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                </Channel>
+            </Band>
+        </RAT>
+    </TestCase>
+    <TestCase mode="QtTest" power_boost="true">
+        <RAT name="LTE">
+            <Band number="41">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">6</Antenna>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                    <Antenna paIndex="0">6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="28">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+					<Antenna paIndex="0">1</Antenna>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+					<Antenna paIndex="0">1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="1,2,3,4,7,34,38,39,40,66">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">6</Antenna>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="5,8,18,19,20,26">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">1</Antenna>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">1</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+        <RAT name="NR5G">
+            <Band number="28">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+					<Antenna paIndex="0">1</Antenna>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+					<Antenna paIndex="0">1</Antenna>
+                </Channel>
+            </Band>
+            <Band number="41">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>1</SubBand>
+                </Channel>
+            </Band>
+            <Band number="1,2,3,7,40,66">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">6</Antenna>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">6</Antenna>
+                </Channel>
+            </Band>
+            <Band number="5,8,20,26">
+                <Channel type="Low">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">1</Antenna>
+                </Channel>
+                <Channel type="High">
+                    <SubBand>0</SubBand>
+                    <Antenna paIndex="0">1</Antenna>
+                </Channel>
+            </Band>
+        </RAT>
+    </TestCase>
+</RFTOOLKIT>

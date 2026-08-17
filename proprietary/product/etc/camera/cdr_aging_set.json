@@ -1,0 +1,5 @@
+[
+{"mCameraId": 0, "mSensorMode": 2, "mCdrMinValue": 0, "mCdrMaxValue": 150, "mCdrStep":2 },
+{"mCameraId": 1, "mSensorMode": 2, "mCdrMinValue": 0, "mCdrMaxValue": 150, "mCdrStep":2 }
+]
+ 

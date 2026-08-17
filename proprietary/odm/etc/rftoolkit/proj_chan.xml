@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RFTOOLKIT>
+    <RAT name="NR5G">
+        <Band number="25">
+            <Channel type="Low">371000</Channel>     <!-- 1855MHz -->
+            <Channel type="Mid">376500</Channel>
+            <Channel type="High">382000</Channel>    <!-- 1910MHz -->
+        </Band>
+        <Band number="71">
+            <Channel type="Low">133600</Channel>     <!-- 668MHz -->
+            <Channel type="Mid">136100</Channel>
+            <Channel type="High">138600</Channel>    <!-- 693MHz -->
+        </Band>
+    </RAT>
+</RFTOOLKIT>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RFTOOLKIT version="V2">
+    <GeneralMode mode="QtTest, Expert, Factory, NPT">
+    <RAT name="WCDMA">
+        <!-- by db/100 -->
+        <GeneralConfig name="Power">
+            <Band number="1, 2, 4, 5, 8">
+                <default>2500</default>
+            </Band>
+        </GeneralConfig>
+    </RAT>
+    <RAT name="LTE">
+        <!-- by db/100 -->
+        <GeneralConfig name="Power">
+            <Band number="7, 18, 19, 26, 42, 48, 66">
+                <default>2500</default>
+            </Band>
+            <Band number="41">
+                <default>2800</default>
+            </Band>
+        </GeneralConfig>
+    </RAT>
+    <RAT name="NR5G">
+        <!-- by db/100 -->
+        <GeneralConfig name="Power">
+            <Band number="7, 26, 48, 66">
+                <default>2500</default>
+            </Band>
+            <Band number="41">
+                <default>2700</default>
+            </Band>
+            <Band number="78">
+                <default>2800</default>
+            </Band>
+        </GeneralConfig>
+    </RAT>
+    </GeneralMode>
+</RFTOOLKIT>
